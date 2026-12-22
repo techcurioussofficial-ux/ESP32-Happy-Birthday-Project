@@ -4,9 +4,11 @@ Make birthdays more special with this DIY ESP32 electronics project! This projec
 
 Built using an ESP32 development board, this project is perfect for electronics enthusiasts, students, and beginners who want to learn ESP32 programming, OLED interfacing, buzzer control, and LED animations.
 
-## 📸 Project Prototype
+## 📸 Project Prototype / Project Setup
 
-![ESP32 Happy Birthday Project](Images/prototype.jpg)
+Here is the complete ESP32 Happy Birthday project setup:
+
+![ESP32 Happy Birthday Project Setup](Project-Setup.png)
 
 ## ✨ Features
 
@@ -36,6 +38,12 @@ Built using an ESP32 development board, this project is perfect for electronics 
 ## 🔌 Circuit Diagram & Connections
 
 Connect all components to the ESP32 according to the following pin configuration.
+
+## Wiring Diagram
+
+Follow the wiring diagram below to connect the ESP32, 5 LEDs, buzzer and OLED display:
+
+![ESP32 Happy Birthday Wiring Diagram](wiring_diagram%20(2).png)
 
 ### ESP32 GPIO Connections
 
