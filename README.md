@@ -10,6 +10,11 @@ Here is the complete ESP32 Happy Birthday project setup:
 
 ![ESP32 Happy Birthday Project Setup](Project-Setup.png)
 
+### 🎬 Project Video Demo
+
+**[▶️ Watch the Project Video on Instagram](https://www.instagram.com/reel/DevFtENO0_J/?utm_source=ig_web_button_share_sheet&fqnt=MzRlODBiNWFlZA==)**
+
+---
 ## ✨ Features
 
 - 🎵 Plays the Happy Birthday melody using a passive buzzer.
